@@ -1,0 +1,1 @@
+**The Database** of this web application is mainly made up of 6 tables. Passenger 
